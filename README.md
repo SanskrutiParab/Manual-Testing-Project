@@ -1,2 +1,1 @@
-# Manual-Testing-Project
-Test scenario &amp; Test Case
+Manual Testing Project for OpenCart E-Commerce Application
